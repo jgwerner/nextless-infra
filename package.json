@@ -2,17 +2,18 @@
   "name": "modernmern-infra",
   "version": "0.1.0",
   "scripts": {
-    "build-prod": "sst build --stage prod",
+    "build-prod": "node init && sst build --stage prod",
     "deploy-prod": "sst deploy --stage prod",
     "remove-prod": "sst remove --stage prod"
   },
   "devDependencies": {
-    "@types/dotenv-flow": "^3.2.0",
-    "@types/node": "^20.2.5"
+    "@types/dotenv-flow": "^3.3.3",
+    "@types/node": "^20.12.11"
   },
   "dependencies": {
-    "dotenv-flow": "^3.2.0",
-    "sst": "^2.10.4"
+    "dotenv-flow": "^3.3.0",
+    "node-fetch": "^3.3.2",
+    "sst": "^2.41.5"
   },
   "author": "Ixartz (https://github.com/ixartz)",
   "private": true
